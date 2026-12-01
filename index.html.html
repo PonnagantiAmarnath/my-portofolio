@@ -1,0 +1,1354 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="Ponnaganti Amarnath - Frontend Developer and AI & ML Enthusiast. Explore my web development, AI, IoT and robotics projects.">
+<title>Ponnaganti Amarnath | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #080d18;
+  --card: #111b2b;
+  --card2: #152238;
+  --text: #edf3ff;
+  --muted: #9eacc2;
+  --accent: #61e2e4;
+  --purple: #a08dff;
+  --border: #26364c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+section {
+  padding: 100px 0 25px;
+}
+
+.accent {
+  color: var(--accent);
+}
+
+.gradient {
+  background: linear-gradient(100deg, var(--accent), var(--purple));
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+/* NAVIGATION */
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  background: rgba(8,13,24,.93);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--border);
+}
+
+nav {
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: "Space Grotesk";
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.nav-links {
+  display: flex;
+  gap: 27px;
+  align-items: center;
+}
+
+.nav-links a {
+  font-size: 13px;
+  color: var(--muted);
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: 0;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 720px;
+  padding-top: 155px;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.status {
+  display: inline-block;
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  padding: 7px 14px;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #8fe5c1;
+}
+
+.status:before {
+  content: "● ";
+  color: #69e6b7;
+}
+
+.hero h1 {
+  font: 700 clamp(48px, 7vw, 82px)/1.08 "Space Grotesk";
+  letter-spacing: -3px;
+  margin: 25px 0 15px;
+}
+
+.hero h2 {
+  font: 500 clamp(18px, 2.5vw, 25px) "Space Grotesk";
+  color: #dce6f5;
+}
+
+.hero h2 span {
+  color: var(--accent);
+}
+
+.hero p {
+  max-width: 570px;
+  color: var(--muted);
+  font-size: 14px;
+  margin: 22px 0;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .3s;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: linear-gradient(110deg, var(--accent), var(--purple));
+  color: #08111e;
+}
+
+.btn-outline {
+  border: 1px solid var(--border);
+  color: white;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.socials {
+  display: flex;
+  gap: 22px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.socials a {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.socials a:hover {
+  color: var(--accent);
+}
+
+.profile-area {
+  display: grid;
+  place-items: center;
+  min-height: 350px;
+  position: relative;
+}
+
+.profile-circle {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top left, #3c5678, #111b2b 75%);
+  border: 2px solid #61e2e477;
+  box-shadow: 0 0 70px #61e2e422;
+  overflow: hidden;
+}
+
+.profile-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.initials {
+  font: 700 75px "Space Grotesk";
+}
+
+.initials span {
+  color: var(--accent);
+}
+
+.floating {
+  position: absolute;
+  background: var(--card2);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 10px 14px;
+  font-size: 11px;
+  box-shadow: 0 10px 30px #0005;
+}
+
+.float1 { top: 30px; left: 0; }
+.float2 { top: 100px; right: 0; }
+.float3 { bottom: 30px; left: 10px; }
+
+/* SECTION HEADINGS */
+
+.eyebrow {
+  color: var(--accent);
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.section-heading {
+  font: 600 clamp(34px, 5vw, 48px)/1.2 "Space Grotesk";
+  margin-bottom: 35px;
+  letter-spacing: -1px;
+}
+
+.muted {
+  color: #8190a8;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+}
+
+.about-statement {
+  font: 500 29px/1.5 "Space Grotesk";
+}
+
+.about-statement span {
+  color: var(--accent);
+}
+
+.about-description p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.facts {
+  display: flex;
+  gap: 35px;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.facts strong {
+  display: block;
+  font: 600 19px "Space Grotesk";
+}
+
+.facts small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 17px;
+}
+
+.skill-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 25px;
+  border-radius: 10px;
+  transition: .3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+}
+
+.skill-card h3 {
+  font: 600 19px "Space Grotesk";
+  margin-bottom: 10px;
+}
+
+.skill-card p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 17px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tags span {
+  background: #1b3045;
+  border: 1px solid #30465f;
+  color: #d2e2f5;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 10px;
+}
+
+/* PROJECTS */
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.filter-btn {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  padding: 9px 15px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: #183143;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: #61e2e477;
+}
+
+.project-card.hide {
+  display: none;
+}
+
+.project-banner {
+  height: 145px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(130deg, #253d60, #17243c);
+  font-size: 48px;
+}
+
+.project-content {
+  padding: 23px;
+}
+
+.project-type {
+  color: var(--accent);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.project-content h3 {
+  font: 600 21px "Space Grotesk";
+  margin: 8px 0;
+}
+
+.project-content p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+  margin-bottom: 16px;
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--accent);
+  font-size: 11px;
+}
+
+/* EDUCATION */
+
+.education-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 30px;
+  border-left: 3px solid var(--accent);
+}
+
+.education-card h3 {
+  font: 600 23px "Space Grotesk";
+  margin: 8px 0;
+}
+
+.education-card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.education-year {
+  color: var(--accent);
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 16px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.contact-item:hover {
+  border-color: var(--accent);
+}
+
+.contact-item small {
+  display: block;
+  color: var(--accent);
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.contact-item strong {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.contact-form {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.contact-form h3 {
+  font: 600 21px "Space Grotesk";
+  margin-bottom: 10px;
+}
+
+.contact-form p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.contact-form label {
+  display: block;
+  margin: 12px 0 5px;
+  font-size: 11px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  background: #09111f;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: white;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--accent);
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  margin-top: 15px;
+  border: 0;
+}
+
+#formStatus {
+  display: block;
+  color: var(--accent);
+  font-size: 11px;
+  margin-top: 10px;
+}
+
+/* FOOTER */
+
+footer {
+  margin-top: 80px;
+  padding: 25px 0;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.back-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: var(--card2);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: .3s;
+}
+
+.back-top.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 130px;
+    min-height: auto;
+    padding-bottom: 60px;
+  }
+
+  .profile-area {
+    min-height: 320px;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media(max-width: 650px) {
+  section {
+    padding-top: 80px;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background: #0d1727;
+    padding: 25px;
+    flex-direction: column;
+    gap: 20px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hero h1 {
+    font-size: 56px;
+  }
+
+  .skills-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .facts {
+    gap: 18px;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav class="container">
+    <a href="#home" class="logo">AMARNATH<span>.</span></a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="hero container" id="home">
+
+  <div>
+    <div class="status">ENGINEERING STUDENT · OPEN TO OPPORTUNITIES</div>
+
+    <h1>
+      Ponnaganti<br>
+      <span class="gradient">Amarnath</span>
+    </h1>
+
+    <h2>Frontend Developer <span>/</span> AI&ML Enthusiast</h2>
+
+    <p>
+      I build responsive, user-focused web experiences and explore
+      intelligent technology through machine learning, IoT and robotics.
+      I enjoy transforming ideas into practical digital solutions.
+    </p>
+
+    <div class="buttons">
+      <a href="#projects" class="btn btn-primary">Explore My Projects ↘</a>
+      <a href="#contact" class="btn btn-outline">Let's Connect ↗</a>
+      <a href="D:\5th SEM\portofolio\amarnath-portfolio\amarnath-portfolio\resume.pdf"
+   class="btn btn-outline"
+   download>
+   Download Resume ↓</a>
+    </div>
+
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/amarnath-ponnaganti-b16b63312/"
+         target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
+      <a href="https://github.com/PonnagantiAmarnath"
+         target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+      <a href="mailto:ponnagantiamarnadh@gmail.com">Email ↗</a>
+    </div>
+  </div>
+
+  <div class="profile-area">
+    <div class="floating float1">✦ FRONTEND DEVELOPMENT</div>
+    <div class="floating float2">AI / ML</div>
+     <div class="floating float3">◈ ROBOTICS & IoT</div>
+    <div class="profile-circle">
+      <!-- ADD YOUR PHOTO:
+      Put your photo in the same folder as index.html
+      and name it profile.jpg.
+      Then replace the initials div with:
+      <img src="profile.jpg" alt="Ponnaganti Amarnath">
+      -->
+      <img src="D:\5th SEM\portofolio\amarnath-portfolio\amarnath-portfolio\pic.jpeg" alt="Ponnaganti Amarnath"></div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section class="container" id="about">
+
+  <p class="eyebrow">01 / ABOUT ME</p>
+
+  <h2 class="section-heading">
+    Curious mind.<br>
+    <span class="muted">Purposeful building.</span>
+  </h2>
+
+  <div class="about-grid">
+
+    <div>
+      <p class="about-statement">
+        I am an Engineering undergraduate at Amrita Vishwa
+Vidyapeetham, passionate about frontend development,
+user interface design, Artificial Intelligence and
+Machine Learning.
+      </p>
+    </div>
+
+    <div class="about-description">
+
+      <p>
+        I am currently pursuing my engineering education at
+        Amrita Vishwa Vidyapeetham. I enjoy designing and developing
+        responsive, user-friendly web interfaces and building practical
+        technology solutions.
+      </p>
+
+      <p>
+        I enjoy developing responsive and intuitive web
+interfaces using HTML, CSS and JavaScript, while
+strengthening my programming skills in Python, Java
+and SQL.
+      </p>
+
+      <p>
+        I am continuously improving my technical expertise,
+problem-solving abilities and development skills,
+with the goal of contributing to innovative
+technology projects and growing as a software
+developer.
+      </p>
+
+      <p>
+        I value curiosity, consistency and collaboration.
+        My goal is to contribute to innovative projects while
+        growing as a developer and technology professional.
+      </p>
+
+      <div class="facts">
+        <div>
+          <strong>2028</strong>
+          <small>Expected Graduation</small>
+        </div>
+
+        <div>
+          <strong>AI + Web</strong>
+          <small>Technical Interests</small>
+        </div>
+
+        <div>
+          <strong>Build</strong>
+          <small>Learning Approach</small>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS SECTION -->
+
+<section class="container" id="skills">
+
+  <p class="eyebrow">02 / TECHNICAL TOOLKIT</p>
+
+  <h2 class="section-heading">
+    Skills &amp; <span class="muted">Technologies.</span>
+  </h2>
+
+  <div class="skills-grid">
+
+    <div class="skill-card">
+      <h3>01. Frontend Development</h3>
+      <p>
+        Creating responsive and user-friendly web interfaces
+        with an emphasis on layout, usability and accessibility.
+      </p>
+      <div class="tags">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+        <span>React.js*</span>
+        <span>Responsive Design</span>
+        <span>UI Fundamentals</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <h3>02. Programming</h3>
+      <p>
+        Programming fundamentals, logical thinking and
+        problem-solving using programming languages.
+      </p>
+      <div class="tags">
+        <span>Python</span>
+        <span>Java</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <h3>03. Database Management</h3>
+      <p>
+        Understanding relational databases, SQL queries
+        and structured data management.
+      </p>
+      <div class="tags">
+        <span>SQL</span>
+        <span>DBMS</span>
+        <span>Relational Databases</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <h3>04. Artificial Intelligence ; ML</h3>
+      <p>
+        Exploring data-driven applications, prediction,
+        classification and machine-learning concepts.
+      </p>
+      <div class="tags">
+        <span>Artificial Intelligence</span>
+        <span>Machine Learning</span>
+        <span>Classification</span>
+        <span>Data Analysis*</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <h3>05. Tools ; Emerging Technologies</h3>
+      <p>
+        Exploring development tools, connected devices,
+        autonomous systems and intelligent applications.
+      </p>
+      <div class="tags">
+        <span>Git*</span>
+        <span>GitHub*</span>
+        <span>IoT</span>
+        <span>Robotics</span>
+        <span>SLAM</span>
+      </div>
+    </div>
+
+  </div>
+
+  <p style="color:#8494aa;font-size:10px;margin-top:15px">
+    *Keep React.js, Data Analysis, Git and GitHub only if you have
+    hands-on experience and can explain them in an interview.
+  </p>
+
+</section>
+
+<!-- PROJECTS SECTION -->
+
+<section class="container" id="projects">
+
+  <p class="eyebrow">03 / MY WORK</p>
+
+  <h2 class="section-heading">
+    Featured <span class="muted">Projects.</span>
+  </h2>
+
+  <p style="color:var(--muted);font-size:13px;margin-bottom:25px">
+    A selection of academic and prototype projects exploring
+    frontend development, artificial intelligence, IoT and robotics.
+  </p>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All Projects</button>
+    <button class="filter-btn" data-filter="web">Web Development</button>
+    <button class="filter-btn" data-filter="ai">AI & IoT</button>
+    <button class="filter-btn" data-filter="robotics">Robotics</button>
+  </div>
+
+  <div class="projects-grid">
+
+    <article class="project-card" data-category="ai">
+      <div class="project-banner">♥</div>
+      <div class="project-content">
+        <div class="project-type">MACHINE LEARNING</div>
+        <h3>Heart Disease Prediction</h3>
+        <p>
+          A machine-learning classification project that explores
+          the use of patient health-related attributes to estimate
+          the likelihood of heart disease. The project involves
+          understanding data preprocessing, feature selection,
+          model training and performance evaluation.
+        </p>
+        <div class="tags">
+          <span>Python</span>
+          <span>Machine Learning</span>
+          <span>Classification</span>
+        </div>
+        <a class="project-link"
+           href="https://github.com/YOUR_GITHUB_USERNAME"
+           target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+      </div>
+    </article>
+
+    <article class="project-card" data-category="ai">
+      <div class="project-banner">🌱</div>
+      <div class="project-content">
+        <div class="project-type">SMART AGRICULTURE</div>
+        <h3>AgriMitra – Crop Advisory System</h3>
+        <p>
+          An agricultural advisory concept designed to support
+          farmers with data-informed crop decisions. The proposed
+          system explores soil characteristics, weather information,
+          crop recommendations and accessible advisory interaction.
+        </p>
+        <div class="tags">
+          <span>Artificial Intelligence</span>
+          <span>Agriculture</span>
+          <span>Data</span>
+        </div>
+        <a class="project-link"
+           href="https://github.com/YOUR_GITHUB_USERNAME"
+           target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+      </div>
+    </article>
+
+    <article class="project-card" data-category="ai">
+      <div class="project-banner">◉</div>
+      <div class="project-content">
+        <div class="project-type">PRIVACY-AWARE IOT</div>
+        <h3>Indoor Air Quality Monitoring</h3>
+        <p>
+          An IoT-based project concept for monitoring indoor
+          environmental conditions using sensors. It focuses
+          on collecting useful air-quality measurements while
+          avoiding unnecessary personal or sensitive information.
+        </p>
+        <div class="tags">
+          <span>IoT</span>
+          <span>Sensors</span>
+          <span>Monitoring</span>
+        </div>
+        <a class="project-link"
+           href="https://github.com/YOUR_GITHUB_USERNAME"
+           target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+      </div>
+    </article>
+
+    <article class="project-card" data-category="web">
+      <div class="project-banner">✈</div>
+      <div class="project-content">
+        <div class="project-type">FRONTEND DEVELOPMENT</div>
+        <h3>Flight Booking User Interface</h3>
+        <p>
+          A flight-booking frontend concept designed to provide
+          users with a clear and intuitive booking experience.
+          It can demonstrate responsive page layouts, form design,
+          input handling and interactive user-interface components.
+        </p>
+        <div class="tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>UI Design</span>
+        </div>
+        <a class="project-link"
+           href="https://github.com/YOUR_GITHUB_USERNAME"
+           target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+      </div>
+    </article>
+
+    <article class="project-card" data-category="robotics">
+      <div class="project-banner">⌖</div>
+      <div class="project-content">
+        <div class="project-type">ROBOTICS / SLAM</div>
+        <h3>Underwater Pipeline Inspection & Tracking</h3>
+        <p>
+          A robotics project focused on underwater pipeline
+          inspection using autonomous navigation concepts.
+          It explores SLAM-based mapping, systematic inspection,
+          defect-location tracking and visualizing robot movement.
+        </p>
+        <div class="tags">
+          <span>SLAM</span>
+          <span>Robotics</span>
+          <span>Mapping</span>
+          <span>Navigation</span>
+        </div>
+        <a class="project-link"
+           href="https://github.com/YOUR_GITHUB_USERNAME"
+           target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+      </div>
+    </article>
+
+    <article class="project-card" data-category="robotics">
+      <div class="project-banner">🤖</div>
+      <div class="project-content">
+        <div class="project-type">ROBOTICS / DIGITAL TWIN</div>
+        <h3>Fault-Tolerant Warehouse Mobile Robot</h3>
+        <p>
+          A warehouse automation project concept combining a
+          mobile robot and a digital-twin environment. It explores
+          navigation, system monitoring and fault-tolerant operation
+          to support reliable warehouse movement and task execution.
+        </p>
+        <div class="tags">
+          <span>Mobile Robotics</span>
+          <span>Digital Twin</span>
+          <span>Navigation</span>
+        </div>
+        <a class="project-link"
+           href="https://github.com/YOUR_GITHUB_USERNAME"
+           target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+      </div>
+    </article>
+
+  </div>
+
+  <p style="color:#8494aa;font-size:10px;margin-top:18px">
+    Project summaries are initial drafts based on the project names
+    you supplied. Update them with your actual implementation,
+    personal contribution, technologies, results and working links.
+  </p>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section class="container" id="education">
+
+  <p class="eyebrow">04 / EDUCATION</p>
+
+  <h2 class="section-heading">
+    Academic <span class="muted">Background.</span>
+  </h2>
+
+  <div class="education-card">
+
+    <div class="education-year">EXPECTED GRADUATION · 2028</div>
+
+    <h3>Amrita Vishwa Vidyapeetham</h3>
+
+    <p><strong>Engineering Undergraduate</strong></p>
+
+    <p>
+      Pursuing engineering education with interests in frontend
+      development, programming, database management, artificial
+      intelligence, machine learning and robotics.
+    </p>
+
+    <p style="margin-top:12px">
+      Focused on strengthening technical foundations through
+      academic learning, practical projects and continuous
+      skill development.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="container" id="contact">
+
+  <p class="eyebrow">05 / GET IN TOUCH</p>
+
+  <h2 class="section-heading">
+    Let's build something<br>
+    <span class="gradient">meaningful together.</span>
+  </h2>
+
+  <p style="color:var(--muted);font-size:13px;margin-bottom:30px">
+    I am interested in connecting with developers, collaborators
+    and organizations working on innovative technology.
+    Feel free to reach out.
+  </p>
+
+  <div class="contact-grid">
+
+    <div class="contact-list">
+
+      <a class="contact-item" href="mailto:ponnagantiamarnadh@gmail.com">
+        <span>
+          <small>EMAIL</small>
+          <strong>ponnagantiamarnadh@gmail.com</strong>
+        </span>
+        <b>↗</b>
+      </a>
+
+      <a class="contact-item" href="tel:+917670966878">
+        <span>
+          <small>PHONE</small>
+          <strong>+91 76709 66878</strong>
+        </span>
+        <b>↗</b>
+      </a>
+
+      <a class="contact-item"
+         href="https://wa.me/917670966878"
+         target="_blank" rel="noopener noreferrer">
+        <span>
+          <small>WHATSAPP</small>
+          <strong>Message me on WhatsApp</strong>
+        </span>
+        <b>↗</b>
+      </a>
+
+      <a class="contact-item"
+         href="https://www.linkedin.com/in/amarnath-ponnaganti-b16b63312/"
+         target="_blank" rel="noopener noreferrer">
+        <span>
+          <small>LINKEDIN</small>
+          <strong>Connect professionally</strong>
+        </span>
+        <b>↗</b>
+      </a>
+
+      <a class="contact-item"
+         href="https://github.com/PonnagantiAmarnath"
+         target="_blank" rel="noopener noreferrer">
+        <span>
+          <small>GITHUB</small>
+          <strong>Explore my repositories</strong>
+        </span>
+        <b>↗</b>
+      </a>
+
+    </div>
+
+    <form class="contact-form" id="contactForm">
+
+      <h3>Send a message</h3>
+
+      <p>
+        Complete the fields below. Your email application
+        will open with the message prepared.
+      </p>
+
+      <label for="name">Your Name</label>
+      <input id="name" type="text" placeholder="Enter your name" required>
+
+      <label for="email">Your Email</label>
+      <input id="email" type="email" placeholder="name@example.com" required>
+
+      <label for="message">Your Message</label>
+      <textarea id="message" rows="5"
+        placeholder="Write your message..." required></textarea>
+
+      <button type="submit" class="btn btn-primary">
+        Prepare Email ↗
+      </button>
+
+      <small id="formStatus" aria-live="polite"></small>
+
+    </form>
+
+  </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="container">
+  <div class="logo">AMARNATH<span>.</span></div>
+  <p>Designed with curiosity and purpose.</p>
+  <p>© <span id="year"></span> Ponnaganti Amarnath</p>
+</footer>
+
+<a href="#home" class="back-top" id="backTop" aria-label="Back to top">↑</a>
+
+<script>
+
+/* MOBILE NAVIGATION */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  const opened = navLinks.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", String(opened));
+  menuBtn.textContent = opened ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuBtn.textContent = "☰";
+    menuBtn.setAttribute("aria-expanded", "false");
+  });
+});
+
+/* AUTOMATIC COPYRIGHT YEAR */
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+/* PROJECT FILTERS */
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+const projects = document.querySelectorAll(".project-card");
+
+filterButtons.forEach(button => {
+
+  button.addEventListener("click", () => {
+
+    filterButtons.forEach(btn =>
+      btn.classList.remove("active")
+    );
+
+    button.classList.add("active");
+
+    const category = button.dataset.filter;
+
+    projects.forEach(project => {
+
+      const show =
+        category === "all" ||
+        project.dataset.category === category;
+
+      project.classList.toggle("hide", !show);
+
+    });
+
+  });
+
+});
+
+/* CONTACT FORM */
+
+document.getElementById("contactForm")
+.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const message = document.getElementById("message").value.trim();
+
+  // CHANGE THIS TO YOUR ACTUAL EMAIL ADDRESS.
+  const destination = "YOUR_EMAIL@example.com";
+
+  const subject = encodeURIComponent(
+    "Portfolio enquiry from " + name
+  );
+
+  const body = encodeURIComponent(
+    "Name: " + name +
+    "\nEmail: " + email +
+    "\n\nMessage:\n" + message
+  );
+
+  document.getElementById("formStatus").textContent =
+    "Opening your email application...";
+
+  window.location.href =
+    `mailto:${destination}?subject=${subject}&body=${body}`;
+
+});
+
+/* BACK TO TOP BUTTON */
+
+const backTop = document.getElementById("backTop");
+
+window.addEventListener("scroll", () => {
+
+  backTop.classList.toggle(
+    "show",
+    window.scrollY > 400
+  );
+
+});
+
+</script>
+
+</body>
+</html>
